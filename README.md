@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Open Plant Data provides structured botanical data, high‑resolution cultivar photos, detailed plant characteristics, and multilingual care information for horticultural software, garden centre product catalogs, and e‑commerce platforms. Their API enables developers to integrate plant taxonomy, growth requirements, and commercial product content into applications, supporting multilingual localization and rich media assets for a global gardening audience.
+Open Plant Data provides a comprehensive library of high‑quality botanical photographs, detailed plant characteristics, and multilingual care information. Their data supports horticultural software, e‑commerce platforms, and plant‑related services, offering ready‑to‑use images, bench‑card designs, plant‑finder tools, and structured data for better product listings and customer experiences.
 
-**Areas:** Company · Horticulture · PlantData · API · ECommerce
+**Areas:** Plant Photos · Structured Plant Data · Bench Cards · Plant Finder · E‑commerce Integration · API
 
 ## Open Plant Data on APIs.io
 
@@ -134,12 +134,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.openplantdata.com/)
 - [Documentation](https://portal.openplantdata.com/api/documentation)
 - [Pricing](https://www.openplantdata.com/pricing)
+- [Support](https://www.openplantdata.com/contact)
+- [Blog](https://www.openplantdata.com/blog-news)
 - [Terms of service](https://www.openplantdata.com/terms-conditions)
 - [Privacy policy](https://www.openplantdata.com/privacy-statement)
 
 ## API Evangelist rating
 
-**Kin Score 49.2** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 49.7** — developing · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
@@ -147,7 +149,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 63.0 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 37.4 |
+| Developer ergonomics | 44.5 |
 | Access clarity | 48.5 |
 
 **Agent readiness 39.2** — agent-ready (gated down from agent-native)
@@ -181,7 +183,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/open-plant-data/](https://apis.io/providers/open-plant-data/).
 
